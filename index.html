@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bass Canyon Signals — Security-Net Audio Archive</title>
+<meta name="description" content="Three days of Bass Canyon festival security & parking radio, captured off the air, transcribed, and opened up. Every over, searchable, with audio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@300;500;700;900&family=Saira+Condensed:wght@600;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scan" aria-hidden="true"></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow mono"><span class="dot"></span> RECOVERED &middot; SECURITY NET &middot; THE GORGE, WA</div>
+    <h1>Bass&nbsp;Canyon<span class="glow">Signals</span></h1>
+    <p class="sub">Three days of the festival&rsquo;s security &amp; parking radio &mdash; captured off the air, machine-transcribed, and opened up. Every over is here to hear.</p>
+    <div class="topstats" id="topstats" aria-live="polite"></div>
+    <a class="scrollcue mono" href="#about">scroll &darr;</a>
+  </div>
+</header>
+
+<main>
+  <section id="about" class="sec">
+    <div class="wrap">
+      <div class="kicker mono">01 &mdash; What this is</div>
+      <h2>We left a radio running.</h2>
+      <div class="prose">
+        <p>Over the weekend of <b>August 13&ndash;16, 2026</b>, a scanner sat on two of Bass Canyon&rsquo;s working channels &mdash; <span class="chip sm">Sec/Med 3</span> and <span class="chip pk">Parking 7</span> &mdash; and recorded every transmission it heard. Each time someone keyed up, the radio saved that <em>over</em> as its own audio clip. By Sunday it had <b id="p-total">&mdash;</b> of them.</p>
+        <p>Then every clip was run through speech-to-text and stitched back into a timeline. The result is below: a browsable, searchable record of a music festival as told entirely by the people running it &mdash; the medics, the parking crews, the gate teams, the net control.</p>
+      </div>
+      <div class="specs">
+        <div class="spec">
+          <div class="spec-n mono" id="s-overs">&mdash;</div>
+          <div class="spec-l">overs captured</div>
+          <div class="spec-d">every keyed transmission, saved as its own clip</div>
+        </div>
+        <div class="spec">
+          <div class="spec-n mono" id="s-hours">&mdash;</div>
+          <div class="spec-l">hours of audio</div>
+          <div class="spec-d">Opus-compressed, streamed on demand</div>
+        </div>
+        <div class="spec">
+          <div class="spec-n mono" id="s-speech">&mdash;</div>
+          <div class="spec-l">had someone talking</div>
+          <div class="spec-d">the rest was static, tones &amp; dead air</div>
+        </div>
+        <div class="spec">
+          <div class="spec-n mono">FM</div>
+          <div class="spec-l">raw analog voice</div>
+          <div class="spec-d">transcribed with Whisper (medium.en)</div>
+        </div>
+      </div>
+      <p class="disclaimer mono">&#9888; The transcripts are machine-generated from noisy analog FM. Treat them as a guide, not gospel &mdash; names, numbers and locations are the least reliable. When something reads strangely, <b>play the audio</b>; that&rsquo;s the record.</p>
+    </div>
+  </section>
+
+  <section id="threads" class="sec">
+    <div class="wrap">
+      <div class="kicker mono">02 &mdash; Threads</div>
+      <h2>The stories in the traffic.</h2>
+      <p class="lead">Airlifts, a shutdown, a crowd nearly going over the rail, a paraglider, rattlesnakes, and the drone call you heard a hundred times. Open a thread to hear the overs that make it up.</p>
+      <div id="threadlist" class="threadlist">
+        <div class="loading mono">loading threads&hellip;</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive" class="sec">
+    <div class="wrap">
+      <div class="kicker mono">03 &mdash; The full archive</div>
+      <h2>Every over, all weekend.</h2>
+      <p class="lead">Search the words, filter by channel or day, and play anything. Nosey is encouraged.</p>
+
+      <div class="tools">
+        <div class="searchwrap">
+          <svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 104.47 10.03l4.75 4.75 1.41-1.41-4.75-4.75A6 6 0 0010 4zm0 2a4 4 0 110 8 4 4 0 010-8z"/></svg>
+          <input id="q" type="search" placeholder="search transcripts &mdash; try &ldquo;narcan&rdquo;, &ldquo;drone&rdquo;, &ldquo;P-16&rdquo;, &ldquo;helicopter&rdquo;&hellip;" autocomplete="off" spellcheck="false">
+          <button id="qclear" class="qclear" title="clear" hidden>&times;</button>
+        </div>
+        <div class="filters mono" id="filters">
+          <button data-f="ch" data-v="" class="on">all ch</button>
+          <button data-f="ch" data-v="SM">Sec/Med</button>
+          <button data-f="ch" data-v="PK">Parking</button>
+          <span class="sep"></span>
+          <button data-f="day" data-v="" class="on">all days</button>
+          <button data-f="day" data-v="Thu">Thu</button>
+          <button data-f="day" data-v="Fri">Fri</button>
+          <button data-f="day" data-v="Sat">Sat</button>
+          <button data-f="day" data-v="Sun">Sun</button>
+          <span class="sep"></span>
+          <button data-f="speech" data-v="1">talking only</button>
+        </div>
+      </div>
+      <div class="count mono" id="count">&mdash;</div>
+      <div id="overlist" class="overlist"></div>
+      <button id="more" class="more" hidden>Load more</button>
+    </div>
+  </section>
+</main>
+
+<section id="redactions" class="sec">
+  <div class="wrap">
+    <div class="kicker mono">04 &mdash; What we removed</div>
+    <h2>What we scrubbed, and why.</h2>
+    <p class="lead">This archive is public, so a small number of directly-identifying details were removed from the transcripts before publishing. <b>Only</b> the three categories below were touched &mdash; staff names and routine operational chatter were left exactly as heard. The original recordings and our private copy are unchanged &mdash; but on this public page both the transcript text <b>and the matching audio</b> were removed (the three clips below play a short tone instead of the words). Every edit is listed here.</p>
+    <div class="redcats">
+      <div class="redcat"><b>GCSO case numbers</b><span>A law-enforcement record ID that ties a real person to a specific incident.</span></div>
+      <div class="redcat"><b>License-plate values</b><span>A vehicle identifier read out on the air during a stop.</span></div>
+      <div class="redcat"><b>Personal cell numbers</b><span>A private phone number someone spoke over the radio.</span></div>
+    </div>
+    <div id="redlist" class="redlist"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="mono">END OF TRANSMISSION</p>
+    <p class="fine">Captured off-air on public festival operations channels for personal, non-commercial documentation. Transcripts are automated and imperfect. No affiliation with Bass Canyon, Excision, or Live Nation.</p>
+  </div>
+</footer>
+
+<div class="nowplaying mono" id="np" hidden>
+  <button class="np-btn" id="np-btn" aria-label="pause">&#9632;</button>
+  <div class="np-meta"><span id="np-t"></span><span id="np-x"></span></div>
+  <div class="np-wave" id="np-wave"><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+
+<audio id="player" preload="none"></audio>
+<script src="app.js"></script>
+</body>
+</html>

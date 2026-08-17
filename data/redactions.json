@@ -1,0 +1,29 @@
+{
+ "count": 3,
+ "items": [
+  {
+   "dt": "Thu 23:41:09",
+   "ch": "PK",
+   "cats": [
+    "GCSO case number"
+   ],
+   "after": "we have a case number for you, group of [case number removed]"
+  },
+  {
+   "dt": "Fri 16:18:11",
+   "ch": "SM",
+   "cats": [
+    "personal phone number"
+   ],
+   "after": "[cell number removed] please call my cell phone"
+  },
+  {
+   "dt": "Sat 02:46:46",
+   "ch": "SM",
+   "cats": [
+    "license plate"
+   ],
+   "after": "license plate number [license plate removed]"
+  }
+ ]
+}

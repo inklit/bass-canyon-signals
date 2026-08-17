@@ -1,0 +1,27 @@
+{
+ "total": 4366,
+ "speech": 2834,
+ "minutes": 389,
+ "hours": 6.5,
+ "channels": {
+  "Sec/Med 3": 2933,
+  "Parking 7": 1433
+ },
+ "byday": {
+  "Thu": 900,
+  "Fri": 1406,
+  "Sat": 1941,
+  "Sun": 119
+ },
+ "first": "Thu Aug 13, 6:23 PM",
+ "last": "Sun Aug 16, 1:25 AM",
+ "medical": 64,
+ "amr": 51,
+ "heli": 29,
+ "drone": 12,
+ "arrests": 14,
+ "crowd": 21,
+ "weather": 11,
+ "narcan": 1,
+ "canine": 8
+}
